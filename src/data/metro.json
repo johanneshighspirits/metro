@@ -1,0 +1,3368 @@
+[
+  {
+    "trip": {
+      "tripId": "14010100701464678",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520070",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.3260498046875,
+      "longitude": 18.064163208007812,
+      "bearing": 319,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302766,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464678",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002601003",
+        "stop_name": "Liljeholmen",
+        "arrival_time": "15:11:00",
+        "departure_time": "15:11:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002531001",
+        "stop_name": "Hornstull",
+        "arrival_time": "15:12:30",
+        "departure_time": "15:12:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002521001",
+        "stop_name": "Zinkensdamm",
+        "arrival_time": "15:14:00",
+        "departure_time": "15:14:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370235",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500157",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.33351135253906,
+      "longitude": 17.989561080932617,
+      "bearing": 251,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370235",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001721001",
+        "stop_name": "Hagsätra",
+        "arrival_time": "14:41:30",
+        "departure_time": "14:41:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001711001",
+        "stop_name": "Rågsved",
+        "arrival_time": "14:43:30",
+        "departure_time": "14:43:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001701001",
+        "stop_name": "Högdalen",
+        "arrival_time": "14:45:30",
+        "departure_time": "14:45:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001900000",
+      "short_name": "19",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370481",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500111",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.34231948852539,
+      "longitude": 18.038938522338867,
+      "bearing": 53,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370481",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001331002",
+        "stop_name": "Hässelby strand",
+        "arrival_time": "14:52:30",
+        "departure_time": "14:52:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001321002",
+        "stop_name": "Hässelby gård",
+        "arrival_time": "14:54:00",
+        "departure_time": "14:54:00",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001311002",
+        "stop_name": "Johannelund",
+        "arrival_time": "14:55:30",
+        "departure_time": "14:55:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001800000",
+      "short_name": "18",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464393",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520067",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.30815887451172,
+      "longitude": 18.018245697021484,
+      "bearing": 207,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302769,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464393",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002301002",
+        "stop_name": "Mörby centrum",
+        "arrival_time": "14:53:45",
+        "departure_time": "14:53:45",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002251002",
+        "stop_name": "Danderyds sjukhus",
+        "arrival_time": "14:55:15",
+        "departure_time": "14:55:15",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002241002",
+        "stop_name": "Bergshamra",
+        "arrival_time": "14:56:45",
+        "departure_time": "14:56:45",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553902",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510001",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.330135345458984,
+      "longitude": 18.045072555541992,
+      "bearing": 269,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302756,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553902",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003031002",
+        "stop_name": "Kungsträdgården",
+        "arrival_time": "15:16:00",
+        "departure_time": "15:16:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001051005",
+        "stop_name": "T-Centralen",
+        "arrival_time": "15:17:30",
+        "departure_time": "15:17:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003131001",
+        "stop_name": "Rådhuset",
+        "arrival_time": "15:19:00",
+        "departure_time": "15:19:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001100000",
+      "short_name": "11",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464888",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520017",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.2867317199707,
+      "longitude": 17.964738845825195,
+      "bearing": 173,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302636,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464888",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002851001",
+        "stop_name": "Fruängen",
+        "arrival_time": "15:25:15",
+        "departure_time": "15:25:15",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002841001",
+        "stop_name": "Västertorp",
+        "arrival_time": "15:26:15",
+        "departure_time": "15:26:15",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002831001",
+        "stop_name": "Hägerstensåsen",
+        "arrival_time": "15:27:45",
+        "departure_time": "15:27:45",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701371090",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500086",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.36174392700195,
+      "longitude": 17.8326358795166,
+      "bearing": 202,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302413,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701371090",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001331002",
+        "stop_name": "Hässelby strand",
+        "arrival_time": "15:22:30",
+        "departure_time": "15:22:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001321002",
+        "stop_name": "Hässelby gård",
+        "arrival_time": "15:24:00",
+        "departure_time": "15:24:00",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001311002",
+        "stop_name": "Johannelund",
+        "arrival_time": "15:25:30",
+        "departure_time": "15:25:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001800000",
+      "short_name": "18",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464861",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520048",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.36625671386719,
+      "longitude": 18.053691864013672,
+      "bearing": 168,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302769,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464861",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002301002",
+        "stop_name": "Mörby centrum",
+        "arrival_time": "15:23:45",
+        "departure_time": "15:23:45",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002251002",
+        "stop_name": "Danderyds sjukhus",
+        "arrival_time": "15:25:15",
+        "departure_time": "15:25:15",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002241002",
+        "stop_name": "Bergshamra",
+        "arrival_time": "15:26:45",
+        "departure_time": "15:26:45",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464594",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520072",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.316646575927734,
+      "longitude": 18.038734436035156,
+      "bearing": 255,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302769,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464594",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002221002",
+        "stop_name": "Tekniska högskolan",
+        "arrival_time": "15:06:00",
+        "departure_time": "15:06:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002211002",
+        "stop_name": "Stadion",
+        "arrival_time": "15:07:45",
+        "departure_time": "15:07:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002101002",
+        "stop_name": "Östermalmstorg",
+        "arrival_time": "15:09:30",
+        "departure_time": "15:09:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464576",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520024",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.31633377075195,
+      "longitude": 18.06439971923828,
+      "bearing": 110,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302769,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464576",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002851001",
+        "stop_name": "Fruängen",
+        "arrival_time": "15:05:15",
+        "departure_time": "15:05:15",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002841001",
+        "stop_name": "Västertorp",
+        "arrival_time": "15:06:15",
+        "departure_time": "15:06:15",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002831001",
+        "stop_name": "Hägerstensåsen",
+        "arrival_time": "15:07:45",
+        "departure_time": "15:07:45",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370887",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500127",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.349361419677734,
+      "longitude": 17.881582260131836,
+      "bearing": 156,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370887",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001331002",
+        "stop_name": "Hässelby strand",
+        "arrival_time": "15:12:30",
+        "departure_time": "15:12:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001321002",
+        "stop_name": "Hässelby gård",
+        "arrival_time": "15:14:00",
+        "departure_time": "15:14:00",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001311002",
+        "stop_name": "Johannelund",
+        "arrival_time": "15:15:30",
+        "departure_time": "15:15:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001800000",
+      "short_name": "18",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370937",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500121",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.244171142578125,
+      "longitude": 18.093055725097656,
+      "bearing": 333,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370937",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001881001",
+        "stop_name": "Farsta strand",
+        "arrival_time": "15:18:00",
+        "departure_time": "15:18:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001871001",
+        "stop_name": "Farsta",
+        "arrival_time": "15:19:30",
+        "departure_time": "15:19:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001861001",
+        "stop_name": "Hökarängen",
+        "arrival_time": "15:21:30",
+        "departure_time": "15:21:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001800000",
+      "short_name": "18",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553988",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510007",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.330257415771484,
+      "longitude": 18.073631286621094,
+      "bearing": 118,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553988",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003031002",
+        "stop_name": "Kungsträdgården",
+        "arrival_time": "15:26:00",
+        "departure_time": "15:26:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001051005",
+        "stop_name": "T-Centralen",
+        "arrival_time": "15:27:30",
+        "departure_time": "15:27:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003131001",
+        "stop_name": "Rådhuset",
+        "arrival_time": "15:29:00",
+        "departure_time": "15:29:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001100000",
+      "short_name": "11",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370438",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500088",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.34023666381836,
+      "longitude": 18.05910873413086,
+      "bearing": 334,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370438",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001721001",
+        "stop_name": "Hagsätra",
+        "arrival_time": "14:51:30",
+        "departure_time": "14:51:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001711001",
+        "stop_name": "Rågsved",
+        "arrival_time": "14:53:30",
+        "departure_time": "14:53:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001701001",
+        "stop_name": "Högdalen",
+        "arrival_time": "14:55:30",
+        "departure_time": "14:55:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001900000",
+      "short_name": "19",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370165",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500131",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.33829879760742,
+      "longitude": 17.93967628479004,
+      "bearing": 286,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370165",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001951001",
+        "stop_name": "Skarpnäck",
+        "arrival_time": "14:39:00",
+        "departure_time": "14:39:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001941001",
+        "stop_name": "Bagarmossen",
+        "arrival_time": "14:40:30",
+        "departure_time": "14:40:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001931001",
+        "stop_name": "Kärrtorp",
+        "arrival_time": "14:42:30",
+        "departure_time": "14:42:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001700000",
+      "short_name": "17",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553946",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510014",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.330322265625,
+      "longitude": 18.073383331298828,
+      "bearing": 297,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302708,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553946",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003031001",
+        "stop_name": "Kungsträdgården",
+        "arrival_time": "15:21:00",
+        "departure_time": "15:21:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001051005",
+        "stop_name": "T-Centralen",
+        "arrival_time": "15:22:30",
+        "departure_time": "15:22:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003131001",
+        "stop_name": "Rådhuset",
+        "arrival_time": "15:24:00",
+        "departure_time": "15:24:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001000000",
+      "short_name": "10",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370734",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500115",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.290931701660156,
+      "longitude": 18.091264724731445,
+      "bearing": 7,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370734",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001881001",
+        "stop_name": "Farsta strand",
+        "arrival_time": "15:08:00",
+        "departure_time": "15:08:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001871001",
+        "stop_name": "Farsta",
+        "arrival_time": "15:09:30",
+        "departure_time": "15:09:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001861001",
+        "stop_name": "Hökarängen",
+        "arrival_time": "15:11:30",
+        "departure_time": "15:11:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001800000",
+      "short_name": "18",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553752",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510020",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.330108642578125,
+      "longitude": 18.04140281677246,
+      "bearing": 92,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553752",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003481002",
+        "stop_name": "Hjulsta",
+        "arrival_time": "15:00:30",
+        "departure_time": "15:00:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001003471002",
+        "stop_name": "Tensta",
+        "arrival_time": "15:02:00",
+        "departure_time": "15:02:00",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003461002",
+        "stop_name": "Rinkeby",
+        "arrival_time": "15:04:00",
+        "departure_time": "15:04:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001000000",
+      "short_name": "10",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464522",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520068",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.346160888671875,
+      "longitude": 18.06928253173828,
+      "bearing": 301,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302557,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464522",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002601003",
+        "stop_name": "Liljeholmen",
+        "arrival_time": "15:01:00",
+        "departure_time": "15:01:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002531001",
+        "stop_name": "Hornstull",
+        "arrival_time": "15:02:30",
+        "departure_time": "15:02:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002521001",
+        "stop_name": "Zinkensdamm",
+        "arrival_time": "15:04:00",
+        "departure_time": "15:04:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464549",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520058",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.32481002807617,
+      "longitude": 18.065902709960938,
+      "bearing": 157,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302766,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464549",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002301002",
+        "stop_name": "Mörby centrum",
+        "arrival_time": "15:03:45",
+        "departure_time": "15:03:45",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002251002",
+        "stop_name": "Danderyds sjukhus",
+        "arrival_time": "15:05:15",
+        "departure_time": "15:05:15",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002241002",
+        "stop_name": "Bergshamra",
+        "arrival_time": "15:06:45",
+        "departure_time": "15:06:45",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464471",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520003",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.30646896362305,
+      "longitude": 17.998672485351562,
+      "bearing": 268,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302769,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464471",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002131002",
+        "stop_name": "Ropsten",
+        "arrival_time": "14:56:45",
+        "departure_time": "14:56:45",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002121002",
+        "stop_name": "Gärdet",
+        "arrival_time": "14:58:45",
+        "departure_time": "14:58:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002111002",
+        "stop_name": "Karlaplan",
+        "arrival_time": "15:00:30",
+        "departure_time": "15:00:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001300000",
+      "short_name": "13",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370707",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500137",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.29713821411133,
+      "longitude": 18.08524513244629,
+      "bearing": 108,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370707",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001131002",
+        "stop_name": "Odenplan",
+        "arrival_time": "15:04:15",
+        "departure_time": "15:04:15",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001121002",
+        "stop_name": "Rådmansgatan",
+        "arrival_time": "15:05:45",
+        "departure_time": "15:05:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001111002",
+        "stop_name": "Hötorget",
+        "arrival_time": "15:07:15",
+        "departure_time": "15:07:15",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001700000",
+      "short_name": "17",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370571",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500162",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.33456039428711,
+      "longitude": 18.064437866210938,
+      "bearing": 341,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370571",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001951001",
+        "stop_name": "Skarpnäck",
+        "arrival_time": "14:59:00",
+        "departure_time": "14:59:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001941001",
+        "stop_name": "Bagarmossen",
+        "arrival_time": "15:00:30",
+        "departure_time": "15:00:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001931001",
+        "stop_name": "Kärrtorp",
+        "arrival_time": "15:02:30",
+        "departure_time": "15:02:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001700000",
+      "short_name": "17",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553816",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510016",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.34711837768555,
+      "longitude": 18.0045166015625,
+      "bearing": 136,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302741,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553816",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003271002",
+        "stop_name": "Akalla",
+        "arrival_time": "15:06:00",
+        "departure_time": "15:06:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001003261002",
+        "stop_name": "Husby",
+        "arrival_time": "15:07:30",
+        "departure_time": "15:07:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003251002",
+        "stop_name": "Kista",
+        "arrival_time": "15:09:30",
+        "departure_time": "15:09:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001100000",
+      "short_name": "11",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464627",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520034",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.31959915161133,
+      "longitude": 18.072101593017578,
+      "bearing": 164,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302769,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464627",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002131002",
+        "stop_name": "Ropsten",
+        "arrival_time": "15:06:45",
+        "departure_time": "15:06:45",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002121002",
+        "stop_name": "Gärdet",
+        "arrival_time": "15:08:45",
+        "departure_time": "15:08:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002111002",
+        "stop_name": "Karlaplan",
+        "arrival_time": "15:10:30",
+        "departure_time": "15:10:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001300000",
+      "short_name": "13",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464732",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520066",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.29820251464844,
+      "longitude": 17.99701690673828,
+      "bearing": 76,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302766,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464732",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002851001",
+        "stop_name": "Fruängen",
+        "arrival_time": "15:15:15",
+        "departure_time": "15:15:15",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002841001",
+        "stop_name": "Västertorp",
+        "arrival_time": "15:16:15",
+        "departure_time": "15:16:15",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002831001",
+        "stop_name": "Hägerstensåsen",
+        "arrival_time": "15:17:45",
+        "departure_time": "15:17:45",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370910",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500139",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.32693862915039,
+      "longitude": 18.062923431396484,
+      "bearing": 141,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370910",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001131002",
+        "stop_name": "Odenplan",
+        "arrival_time": "15:14:15",
+        "departure_time": "15:14:15",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001121002",
+        "stop_name": "Rådmansgatan",
+        "arrival_time": "15:15:45",
+        "departure_time": "15:15:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001111002",
+        "stop_name": "Hötorget",
+        "arrival_time": "15:17:15",
+        "departure_time": "15:17:15",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001700000",
+      "short_name": "17",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370531",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500103",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.32332229614258,
+      "longitude": 18.06679344177246,
+      "bearing": 331,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370531",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001881001",
+        "stop_name": "Farsta strand",
+        "arrival_time": "14:58:00",
+        "departure_time": "14:58:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001871001",
+        "stop_name": "Farsta",
+        "arrival_time": "14:59:30",
+        "departure_time": "14:59:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001861001",
+        "stop_name": "Hökarängen",
+        "arrival_time": "15:01:30",
+        "departure_time": "15:01:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001800000",
+      "short_name": "18",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701371140",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500012",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.2354736328125,
+      "longitude": 18.101167678833008,
+      "bearing": 139,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701371140",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001881001",
+        "stop_name": "Farsta strand",
+        "arrival_time": "15:28:00",
+        "departure_time": "15:28:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001871001",
+        "stop_name": "Farsta",
+        "arrival_time": "15:29:30",
+        "departure_time": "15:29:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001861001",
+        "stop_name": "Hökarängen",
+        "arrival_time": "15:31:30",
+        "departure_time": "15:31:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001800000",
+      "short_name": "18",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464315",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520004",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.27557373046875,
+      "longitude": 17.887928009033203,
+      "bearing": 251,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302766,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464315",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002131002",
+        "stop_name": "Ropsten",
+        "arrival_time": "14:46:45",
+        "departure_time": "14:46:45",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002121002",
+        "stop_name": "Gärdet",
+        "arrival_time": "14:48:45",
+        "departure_time": "14:48:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002111002",
+        "stop_name": "Karlaplan",
+        "arrival_time": "14:50:30",
+        "departure_time": "14:50:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001300000",
+      "short_name": "13",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370075",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500129",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.28348159790039,
+      "longitude": 18.093219757080078,
+      "bearing": 161,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370075",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001331002",
+        "stop_name": "Hässelby strand",
+        "arrival_time": "14:32:30",
+        "departure_time": "14:32:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001321002",
+        "stop_name": "Hässelby gård",
+        "arrival_time": "14:34:00",
+        "departure_time": "14:34:00",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001311002",
+        "stop_name": "Johannelund",
+        "arrival_time": "14:35:30",
+        "departure_time": "14:35:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001800000",
+      "short_name": "18",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370403",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500149",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.30069351196289,
+      "longitude": 18.080272674560547,
+      "bearing": 170,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302764,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370403",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001241004",
+        "stop_name": "Åkeshov",
+        "arrival_time": "14:51:30",
+        "departure_time": "14:51:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001231002",
+        "stop_name": "Brommaplan",
+        "arrival_time": "14:53:30",
+        "departure_time": "14:53:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001221002",
+        "stop_name": "Abrahamsberg",
+        "arrival_time": "14:55:00",
+        "departure_time": "14:55:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001900000",
+      "short_name": "19",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553860",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510011",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.34730911254883,
+      "longitude": 18.004173278808594,
+      "bearing": 318,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553860",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003031001",
+        "stop_name": "Kungsträdgården",
+        "arrival_time": "15:11:00",
+        "departure_time": "15:11:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001051005",
+        "stop_name": "T-Centralen",
+        "arrival_time": "15:12:30",
+        "departure_time": "15:12:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003131001",
+        "stop_name": "Rådhuset",
+        "arrival_time": "15:14:00",
+        "departure_time": "15:14:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001000000",
+      "short_name": "10",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553774",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510018",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.376564025878906,
+      "longitude": 17.937562942504883,
+      "bearing": 306,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553774",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003031001",
+        "stop_name": "Kungsträdgården",
+        "arrival_time": "15:01:00",
+        "departure_time": "15:01:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001051005",
+        "stop_name": "T-Centralen",
+        "arrival_time": "15:02:30",
+        "departure_time": "15:02:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003131001",
+        "stop_name": "Rådhuset",
+        "arrival_time": "15:04:00",
+        "departure_time": "15:04:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001000000",
+      "short_name": "10",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553838",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510019",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.36320495605469,
+      "longitude": 17.971132278442383,
+      "bearing": 164,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553838",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003481002",
+        "stop_name": "Hjulsta",
+        "arrival_time": "15:10:30",
+        "departure_time": "15:10:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001003471002",
+        "stop_name": "Tensta",
+        "arrival_time": "15:12:00",
+        "departure_time": "15:12:00",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003461002",
+        "stop_name": "Rinkeby",
+        "arrival_time": "15:14:00",
+        "departure_time": "15:14:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001000000",
+      "short_name": "10",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "",
+      "routeId": "9011001001400000",
+      "directionId": 0,
+      "startTime": "10:14:45",
+      "startDate": "20251116"
+    },
+    "vehicle": {
+      "id": "9031001002520052",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.34623718261719,
+      "longitude": 18.069034576416016,
+      "bearing": 301,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302769,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553709",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510009",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.409576416015625,
+      "longitude": 17.92647933959961,
+      "bearing": 322,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302745,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553709",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003031002",
+        "stop_name": "Kungsträdgården",
+        "arrival_time": "14:56:00",
+        "departure_time": "14:56:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001051005",
+        "stop_name": "T-Centralen",
+        "arrival_time": "14:57:30",
+        "departure_time": "14:57:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003131001",
+        "stop_name": "Rådhuset",
+        "arrival_time": "14:59:00",
+        "departure_time": "14:59:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001100000",
+      "short_name": "11",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553795",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510017",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.373844146728516,
+      "longitude": 17.970359802246094,
+      "bearing": 310,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553795",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003031002",
+        "stop_name": "Kungsträdgården",
+        "arrival_time": "15:06:00",
+        "departure_time": "15:06:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001051005",
+        "stop_name": "T-Centralen",
+        "arrival_time": "15:07:30",
+        "departure_time": "15:07:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003131001",
+        "stop_name": "Rådhuset",
+        "arrival_time": "15:09:00",
+        "departure_time": "15:09:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001100000",
+      "short_name": "11",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370278",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500195",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.3146858215332,
+      "longitude": 18.073415756225586,
+      "bearing": 180,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302761,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370278",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001331002",
+        "stop_name": "Hässelby strand",
+        "arrival_time": "14:42:30",
+        "departure_time": "14:42:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001321002",
+        "stop_name": "Hässelby gård",
+        "arrival_time": "14:44:00",
+        "departure_time": "14:44:00",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001311002",
+        "stop_name": "Johannelund",
+        "arrival_time": "14:45:30",
+        "departure_time": "14:45:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001800000",
+      "short_name": "18",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "",
+      "routeId": "9011001001300000",
+      "directionId": 1,
+      "startTime": "09:40:45",
+      "startDate": "20251116"
+    },
+    "vehicle": {
+      "id": "9031001002520045",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.263916015625,
+      "longitude": 17.88544273376465,
+      "bearing": 324,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302769,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "routeInfo": {
+      "route_id": "9011001001300000",
+      "short_name": "13",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370844",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500159",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.274383544921875,
+      "longitude": 18.053852081298828,
+      "bearing": 67,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370844",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001721001",
+        "stop_name": "Hagsätra",
+        "arrival_time": "15:11:30",
+        "departure_time": "15:11:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001711001",
+        "stop_name": "Rågsved",
+        "arrival_time": "15:13:30",
+        "departure_time": "15:13:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001701001",
+        "stop_name": "Högdalen",
+        "arrival_time": "15:15:30",
+        "departure_time": "15:15:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001900000",
+      "short_name": "19",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553924",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510021",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.39684295654297,
+      "longitude": 17.88846206665039,
+      "bearing": 123,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302595,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553924",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003481002",
+        "stop_name": "Hjulsta",
+        "arrival_time": "15:20:30",
+        "departure_time": "15:20:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001003471002",
+        "stop_name": "Tensta",
+        "arrival_time": "15:22:00",
+        "departure_time": "15:22:00",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003461002",
+        "stop_name": "Rinkeby",
+        "arrival_time": "15:24:00",
+        "departure_time": "15:24:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001000000",
+      "short_name": "10",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464750",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520060",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.33503341674805,
+      "longitude": 18.076303482055664,
+      "bearing": 240,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302769,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464750",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002221002",
+        "stop_name": "Tekniska högskolan",
+        "arrival_time": "15:16:00",
+        "departure_time": "15:16:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002211002",
+        "stop_name": "Stadion",
+        "arrival_time": "15:17:45",
+        "departure_time": "15:17:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002101002",
+        "stop_name": "Östermalmstorg",
+        "arrival_time": "15:19:30",
+        "departure_time": "15:19:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464192",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520050",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.334716796875,
+      "longitude": 18.070714950561523,
+      "bearing": 108,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464192",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002781001",
+        "stop_name": "Norsborg",
+        "arrival_time": "14:40:45",
+        "departure_time": "14:40:45",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002771001",
+        "stop_name": "Hallunda",
+        "arrival_time": "14:41:45",
+        "departure_time": "14:41:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002761001",
+        "stop_name": "Alby",
+        "arrival_time": "14:43:45",
+        "departure_time": "14:43:45",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001300000",
+      "short_name": "13",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "",
+      "routeId": "9011001001900000",
+      "directionId": 0,
+      "startTime": "09:31:30",
+      "startDate": "20251116"
+    },
+    "vehicle": {
+      "id": "9031001002500123",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.26203155517578,
+      "longitude": 18.013334274291992,
+      "bearing": 154,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "routeInfo": {
+      "route_id": "9011001001900000",
+      "short_name": "19",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370977",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500109",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.27116775512695,
+      "longitude": 18.13495445251465,
+      "bearing": 6,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370977",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001951001",
+        "stop_name": "Skarpnäck",
+        "arrival_time": "15:19:00",
+        "departure_time": "15:19:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001941001",
+        "stop_name": "Bagarmossen",
+        "arrival_time": "15:20:30",
+        "departure_time": "15:20:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001931001",
+        "stop_name": "Kärrtorp",
+        "arrival_time": "15:22:30",
+        "departure_time": "15:22:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001700000",
+      "short_name": "17",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701553881",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002510004",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.40338897705078,
+      "longitude": 17.94209861755371,
+      "bearing": 147,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302725,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701553881",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001003271002",
+        "stop_name": "Akalla",
+        "arrival_time": "15:16:00",
+        "departure_time": "15:16:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001003261002",
+        "stop_name": "Husby",
+        "arrival_time": "15:17:30",
+        "departure_time": "15:17:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001003251002",
+        "stop_name": "Kista",
+        "arrival_time": "15:19:30",
+        "departure_time": "15:19:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001100000",
+      "short_name": "11",
+      "long_name": "Blå linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "",
+      "routeId": "9011001001300000",
+      "directionId": 0,
+      "startTime": "09:46:15",
+      "startDate": "20251116"
+    },
+    "vehicle": {
+      "id": "9031001002520054",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.34187316894531,
+      "longitude": 18.09507942199707,
+      "bearing": 209,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302769,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "routeInfo": {
+      "route_id": "9011001001300000",
+      "short_name": "13",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370606",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500158",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.30598831176758,
+      "longitude": 18.077295303344727,
+      "bearing": 343,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370606",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001721001",
+        "stop_name": "Hagsätra",
+        "arrival_time": "15:01:30",
+        "departure_time": "15:01:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001711001",
+        "stop_name": "Rågsved",
+        "arrival_time": "15:03:30",
+        "departure_time": "15:03:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001701001",
+        "stop_name": "Högdalen",
+        "arrival_time": "15:05:30",
+        "departure_time": "15:05:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001900000",
+      "short_name": "19",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464159",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520001",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.2420539855957,
+      "longitude": 17.834543228149414,
+      "bearing": 301,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302766,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464159",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002131002",
+        "stop_name": "Ropsten",
+        "arrival_time": "14:36:45",
+        "departure_time": "14:36:45",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002121002",
+        "stop_name": "Gärdet",
+        "arrival_time": "14:38:45",
+        "departure_time": "14:38:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002111002",
+        "stop_name": "Karlaplan",
+        "arrival_time": "14:40:30",
+        "departure_time": "14:40:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001300000",
+      "short_name": "13",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464348",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520035",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.31760787963867,
+      "longitude": 18.04673194885254,
+      "bearing": 78,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464348",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002781001",
+        "stop_name": "Norsborg",
+        "arrival_time": "14:50:45",
+        "departure_time": "14:50:45",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002771001",
+        "stop_name": "Hallunda",
+        "arrival_time": "14:51:45",
+        "departure_time": "14:51:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002761001",
+        "stop_name": "Alby",
+        "arrival_time": "14:53:45",
+        "departure_time": "14:53:45",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001300000",
+      "short_name": "13",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464816",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520053",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.24382019042969,
+      "longitude": 17.814916610717773,
+      "bearing": 95,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302769,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464816",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002781001",
+        "stop_name": "Norsborg",
+        "arrival_time": "15:20:45",
+        "departure_time": "15:20:45",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002771001",
+        "stop_name": "Hallunda",
+        "arrival_time": "15:21:45",
+        "departure_time": "15:21:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002761001",
+        "stop_name": "Alby",
+        "arrival_time": "15:23:45",
+        "departure_time": "15:23:45",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001300000",
+      "short_name": "13",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370368",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500164",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.33266067504883,
+      "longitude": 18.0034236907959,
+      "bearing": 288,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370368",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001951001",
+        "stop_name": "Skarpnäck",
+        "arrival_time": "14:49:00",
+        "departure_time": "14:49:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001941001",
+        "stop_name": "Bagarmossen",
+        "arrival_time": "14:50:30",
+        "departure_time": "14:50:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001931001",
+        "stop_name": "Kärrtorp",
+        "arrival_time": "14:52:30",
+        "departure_time": "14:52:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001700000",
+      "short_name": "17",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464834",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520028",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.310794830322266,
+      "longitude": 18.023197174072266,
+      "bearing": 54,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302694,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464834",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002601003",
+        "stop_name": "Liljeholmen",
+        "arrival_time": "15:21:00",
+        "departure_time": "15:21:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002531001",
+        "stop_name": "Hornstull",
+        "arrival_time": "15:22:30",
+        "departure_time": "15:22:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002521001",
+        "stop_name": "Zinkensdamm",
+        "arrival_time": "15:24:00",
+        "departure_time": "15:24:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001400000",
+      "short_name": "14",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701371012",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500151",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.34213638305664,
+      "longitude": 17.923513412475586,
+      "bearing": 95,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302688,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701371012",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001241004",
+        "stop_name": "Åkeshov",
+        "arrival_time": "15:21:30",
+        "departure_time": "15:21:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001231002",
+        "stop_name": "Brommaplan",
+        "arrival_time": "15:23:30",
+        "departure_time": "15:23:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001221002",
+        "stop_name": "Abrahamsberg",
+        "arrival_time": "15:25:00",
+        "departure_time": "15:25:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001900000",
+      "short_name": "19",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "",
+      "routeId": "9011001001900000",
+      "directionId": 0,
+      "startTime": "10:01:30",
+      "startDate": "20251116"
+    },
+    "vehicle": {
+      "id": "9031001002500145",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.34013366699219,
+      "longitude": 18.059206008911133,
+      "bearing": 154,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "routeInfo": {
+      "route_id": "9011001001900000",
+      "short_name": "19",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370684",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500143",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.335044860839844,
+      "longitude": 17.963064193725586,
+      "bearing": 106,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302767,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370684",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001331002",
+        "stop_name": "Hässelby strand",
+        "arrival_time": "15:02:30",
+        "departure_time": "15:02:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001321002",
+        "stop_name": "Hässelby gård",
+        "arrival_time": "15:04:00",
+        "departure_time": "15:04:00",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001311002",
+        "stop_name": "Johannelund",
+        "arrival_time": "15:05:30",
+        "departure_time": "15:05:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001800000",
+      "short_name": "18",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370774",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500096",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.29962921142578,
+      "longitude": 18.080732345581055,
+      "bearing": 345,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302764,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370774",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001951001",
+        "stop_name": "Skarpnäck",
+        "arrival_time": "15:09:00",
+        "departure_time": "15:09:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001941001",
+        "stop_name": "Bagarmossen",
+        "arrival_time": "15:10:30",
+        "departure_time": "15:10:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001931001",
+        "stop_name": "Kärrtorp",
+        "arrival_time": "15:12:30",
+        "departure_time": "15:12:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001700000",
+      "short_name": "17",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701464504",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002520059",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.30104064941406,
+      "longitude": 17.95713996887207,
+      "bearing": 53,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302766,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701464504",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001002781001",
+        "stop_name": "Norsborg",
+        "arrival_time": "15:00:45",
+        "departure_time": "15:00:45",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001002771001",
+        "stop_name": "Hallunda",
+        "arrival_time": "15:01:45",
+        "departure_time": "15:01:45",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001002761001",
+        "stop_name": "Alby",
+        "arrival_time": "15:03:45",
+        "departure_time": "15:03:45",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001300000",
+      "short_name": "13",
+      "long_name": "Röda linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "",
+      "routeId": "9011001001700000",
+      "directionId": 1,
+      "startTime": "14:07:31",
+      "startDate": "20251116"
+    },
+    "vehicle": {
+      "id": "9031001002500134",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.33378601074219,
+      "longitude": 17.994604110717773,
+      "bearing": 95,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "routeInfo": {
+      "route_id": "9011001001700000",
+      "short_name": "17",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701369962",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500147",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.363277435302734,
+      "longitude": 17.872011184692383,
+      "bearing": 316,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302700,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701369962",
+      "trip_headsign": "",
+      "direction_id": "1"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001951001",
+        "stop_name": "Skarpnäck",
+        "arrival_time": "14:29:00",
+        "departure_time": "14:29:00",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001941001",
+        "stop_name": "Bagarmossen",
+        "arrival_time": "14:30:30",
+        "departure_time": "14:30:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001931001",
+        "stop_name": "Kärrtorp",
+        "arrival_time": "14:32:30",
+        "departure_time": "14:32:30",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001700000",
+      "short_name": "17",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  },
+  {
+    "trip": {
+      "tripId": "14010100701370200",
+      "routeId": "",
+      "directionId": 0,
+      "startTime": "",
+      "startDate": ""
+    },
+    "vehicle": {
+      "id": "9031001002500141",
+      "label": "",
+      "licencePlate": ""
+    },
+    "position": {
+      "latitude": 59.272335052490234,
+      "longitude": 18.050661087036133,
+      "bearing": 197,
+      "speed": -0.30000001192092896
+    },
+    "timestamp": 1763302765,
+    "stopId": "",
+    "occupancyStatus": 0,
+    "tripInfo": {
+      "trip_id": "14010100701370200",
+      "trip_headsign": "",
+      "direction_id": "0"
+    },
+    "upcomingStops": [
+      {
+        "stop_id": "9022001001241004",
+        "stop_name": "Åkeshov",
+        "arrival_time": "14:41:30",
+        "departure_time": "14:41:30",
+        "stop_sequence": "1"
+      },
+      {
+        "stop_id": "9022001001231002",
+        "stop_name": "Brommaplan",
+        "arrival_time": "14:43:30",
+        "departure_time": "14:43:30",
+        "stop_sequence": "2"
+      },
+      {
+        "stop_id": "9022001001221002",
+        "stop_name": "Abrahamsberg",
+        "arrival_time": "14:45:00",
+        "departure_time": "14:45:00",
+        "stop_sequence": "3"
+      }
+    ],
+    "routeInfo": {
+      "route_id": "9011001001900000",
+      "short_name": "19",
+      "long_name": "Gröna linjen",
+      "type": "401"
+    }
+  }
+]

@@ -10,13 +10,20 @@
     "format": "biome format --write"
   },
   "dependencies": {
+    "@vercel/blob": "^2.0.0",
+    "csv-parse": "^6.1.0",
+    "fflate": "^0.8.2",
+    "leaflet": "^1.9.4",
     "next": "16.0.3",
+    "protobufjs": "^7.5.4",
     "react": "19.2.0",
-    "react-dom": "19.2.0"
+    "react-dom": "19.2.0",
+    "swr": "^2.2.0"
   },
   "devDependencies": {
     "@biomejs/biome": "2.2.0",
     "@tailwindcss/postcss": "^4",
+    "@types/leaflet": "^1.9.21",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",

@@ -1,0 +1,114 @@
+.led-icon {
+  display: inline-block;
+  line-height: 0;
+}
+
+:root {
+  /* base line colors */
+  --metro-route-default: #ffffff;
+  --metro-route-green: #3bcf6e;
+  --metro-route-red: #c62610;
+  --metro-route-blue: #1f49df;
+
+  /* glow intensities (rgba) */
+  --metro-route-glow-default: rgb(255 255 255 / 0.5);
+  --metro-route-glow-green: rgb(from var(--metro-route-green) r g b / 0.5);
+  --metro-route-glow-red: rgb(from var(--metro-route-red) r g b / 0.5);
+  --metro-route-glow-blue: rgb(from var(--metro-route-blue) r g b / 0.5);
+}
+
+.led-icon {
+  display: inline-block;
+  line-height: 0;
+
+  .led {
+    display: block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.08);
+    background: var(--metro-route-default);
+    box-shadow: 0 0 6px var(--metro-route-glow-default),
+      0 0 14px rgba(0, 0, 0, 0);
+    transform: translate3d(0, 0, 0);
+
+    &.small {
+      width: 10px;
+      height: 10px;
+    }
+
+    &.large {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* per-line color classes */
+    &.line-default {
+      background: var(--metro-route-default);
+      box-shadow: 0 0 6px var(--metro-route-glow-default),
+        0 0 14px rgba(0, 0, 0, 0);
+    }
+
+    &.line-17,
+    &.line-18,
+    &.line-19 {
+      background: var(--metro-route-green);
+      box-shadow: 0 0 8px var(--metro-route-green),
+        0 0 20px var(--metro-route-glow-green);
+    }
+
+    &.line-13,
+    &.line-14 {
+      background: var(--metro-route-red);
+      box-shadow: 0 0 8px var(--metro-route-red),
+        0 0 20px var(--metro-route-glow-red);
+    }
+
+    &.line-10,
+    &.line-11 {
+      background: var(--metro-route-blue);
+      box-shadow: 0 0 8px var(--metro-route-blue),
+        0 0 20px var(--metro-route-glow-blue);
+    }
+  }
+}
+
+/* ensure tooltip text contrasts on dark map */
+.leaflet-tooltip.my-tooltip {
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+/* Per-line color + glow classes */
+.led.line-default {
+  background: #6b7280;
+  box-shadow: 0 0 6px #6b7280, 0 0 14px #6b728066;
+}
+
+/* green: 17, 18, 19 */
+.led.line-17,
+.led.line-18,
+.led.line-19 {
+  background: #16a34a;
+  box-shadow: 0 0 8px #16a34a, 0 0 20px #16a34a66;
+}
+
+/* red: 13, 14 */
+.led.line-13,
+.led.line-14 {
+  background: #dc2626;
+  box-shadow: 0 0 8px #dc2626, 0 0 20px #dc262666;
+}
+
+/* blue: 10, 11 */
+.led.line-10,
+.led.line-11 {
+  background: #2563eb;
+  box-shadow: 0 0 8px #2563eb, 0 0 20px #2563eb66;
+}
+
+/* slight halo for better visibility on very dark tiles */
+.led {
+  border-color: rgba(255, 255, 255, 0.06);
+}

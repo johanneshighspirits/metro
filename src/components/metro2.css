@@ -1,0 +1,59 @@
+:root {
+  /* base line colors */
+  --metro-route-default: #ffffff;
+  --metro-route-green: #3bcf6e;
+  --metro-route-red: #c62610;
+  --metro-route-blue: #1f49df;
+
+  /* glow intensities (rgba) */
+  --metro-route-glow-default: rgb(255 255 255 / 0.5);
+  --metro-route-glow-green: rgb(from var(--metro-route-green) r g b / 0.5);
+  --metro-route-glow-red: rgb(from var(--metro-route-red) r g b / 0.5);
+  --metro-route-glow-blue: rgb(from var(--metro-route-blue) r g b / 0.5);
+
+  /* size */
+  --circle-size: 8px;
+}
+
+.route-number-10,
+.route-number-11 {
+  --color: var(--metro-route-blue);
+}
+.route-number-13,
+.route-number-14 {
+  --color: var(--metro-route-red);
+}
+.route-number-17,
+.route-number-18,
+.route-number-19 {
+  --color: var(--metro-route-green);
+}
+
+.vehicle {
+  &.route-type-401 {
+    position: absolute;
+    width: var(--circle-size);
+    height: var(--circle-size);
+    pointer-events: none;
+    transition: transform 8s ease-out, rotate 0.4s ease-out;
+  }
+  .vehicle-circle {
+    width: 100%;
+    height: 100%;
+    background: var(--color);
+    border-radius: 50%;
+    box-shadow: 0 0 20px hsl(from var(--color) h s calc(l * 1.2) / 0.8),
+      0 0 14px rgba(0, 0, 0, 0);
+  }
+}
+
+/* .custom-overlay .vehicle-bearing {
+  position: absolute;
+  left: 50%;
+  top: -10px;
+  width: 2px;
+  height: 12px;
+  background: #333;
+  transform: translateX(-50%);
+  border-radius: 1px;
+} */

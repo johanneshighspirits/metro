@@ -1,11 +1,9 @@
-import 'dotenv/config';
 import { unzipSync } from 'fflate';
 import { put } from '@vercel/blob';
 import { writeFile } from 'fs/promises';
 
 const apiKey = process.env.GTFS_REGIONAL_STATIC_API_KEY!;
 const baseUrl = process.env.GTFS_REGIONAL_BASE_URL!;
-
 const operator = 'sl';
 
 export const fetchAndStoreStaticData = async () => {
@@ -52,14 +50,14 @@ export const fetchAndStoreStaticData = async () => {
         copy.byteLength
       );
 
-      console.log(`Uploading static/${filename}`);
+      // console.log(`Uploading static/${filename}`);
       // const uploaded = await put(`static/${filename}`, nodeBuf, {
       //   access: 'public',
       //   addRandomSuffix: false,
       //   contentType: 'text/plain',
       // });
       // results[filename] = uploaded.url;
-      await writeFile(filename, nodeBuf, { encoding: 'utf8' });
+      await writeFile(`static-data/${filename}`, nodeBuf, { encoding: 'utf8' });
       results[filename] = filename;
     }
 

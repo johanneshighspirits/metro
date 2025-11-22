@@ -1,15 +1,21 @@
 // Fetches and parses real-time vehicle positions from GTFS-Realtime protobuf
-
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import protobufjs from 'protobufjs';
-import { readFile } from 'fs/promises';
-import path from 'path';
+import protobuf from 'protobufjs';
+
+const operator = 'sl';
+const baseUrl = process.env.GTFS_REGIONAL_BASE_URL ?? '';
+const apiKey = process.env.GTFS_REGIONAL_REALTIME_API_KEY ?? '';
+
+const vehiclePositionsURL = new URL(
+  `/gtfs-rt/${operator}/VehiclePositions.pb`,
+  baseUrl
+);
+vehiclePositionsURL.searchParams.set('key', apiKey);
 
 let rootProto: protobufjs.Root | null = null;
 
-/**
- * Load the GTFS Realtime proto definition from file
- * Expects gtfs-realtime.proto to be bundled with the build
- */
 async function loadProto(): Promise<protobufjs.Root> {
   if (rootProto) return rootProto;
 
@@ -89,11 +95,22 @@ async function fetchPositionBuffer(): Promise<Buffer> {
  * Parse a GTFS Realtime protobuf buffer and return vehicle positions
  */
 export async function fetchVehiclePositions(): Promise<VehiclePositionData[]> {
-  const root = await loadProto();
-  const FeedMessage = root.lookupType('FeedMessage');
+  const headers: HeadersInit = {
+    'Accept-Encoding': 'br, gzip, deflate',
+  };
+  const res = await fetch(vehiclePositionsURL, { headers });
 
-  // Get the protobuf buffer
-  const buffer = await fetchPositionBuffer();
+  const buffer = new Uint8Array(await res.arrayBuffer());
+
+  // __dirname equivalent in ESM
+  const __filename = fileURLToPath(import.meta.url);
+  const __dirname = path.dirname(__filename);
+
+  // Load proto schema
+  const protoPath = path.join(__dirname, '../app/protos/gtfs-realtime.proto');
+  const root = await protobuf.load(protoPath);
+
+  const FeedMessage = root.lookupType('FeedMessage');
 
   // Decode the protobuf message
   const feedMessage = FeedMessage.decode(buffer) as any;
@@ -105,7 +122,6 @@ export async function fetchVehiclePositions(): Promise<VehiclePositionData[]> {
     for (const entity of feedMessage.entity) {
       if (entity.vehicle) {
         const vp = entity.vehicle;
-
         vehiclePositions.push({
           trip: vp.trip
             ? {

@@ -2,7 +2,9 @@
 // Cache result externally for at least 24h
 
 import { parse } from 'csv-parse';
+import { readFile } from 'fs/promises';
 import { Readable } from 'stream';
+import { VehiclePositionData } from './fetchVehiclePositions';
 
 export interface Agency {
   agency_id?: string;
@@ -91,30 +93,19 @@ async function parseFileFromText<T>(text: string): Promise<T[]> {
  * Fetch GTFS CSV file from URL
  */
 async function fetchGTFSFile(fileName: string): Promise<string> {
-  // TODO:
-  // Refactor this file to read from vercel/blob instead
-  const baseUrl = process.env.GTFS_STATIC_DATA_URL;
-
-  if (!baseUrl) {
-    throw new Error(
-      'GTFS_STATIC_DATA_URL environment variable is not set. Please configure it to fetch static GTFS data. Example: "https://storage.googleapis.com/my-bucket/gtfs/"'
-    );
-  }
-
-  const fileUrl = `${
-    baseUrl.endsWith('/') ? baseUrl : baseUrl + '/'
-  }${fileName}`;
-
-  try {
-    const resp = await fetch(fileUrl, { signal: AbortSignal.timeout(30000) });
-    if (!resp.ok) {
-      throw new Error(`HTTP ${resp.status}: ${resp.statusText}`);
-    }
-    return await resp.text();
-  } catch (err) {
-    const message = err instanceof Error ? err.message : String(err);
-    throw new Error(`Failed to fetch ${fileName} from ${baseUrl}: ${message}`);
-  }
+  const fileUrl = `./static-data/${fileName}`;
+  const content = await readFile(fileUrl, { encoding: 'utf8' });
+  return content;
+  // try {
+  //   const resp = await fetch(fileUrl, { signal: AbortSignal.timeout(30000) });
+  //   if (!resp.ok) {
+  //     throw new Error(`HTTP ${resp.status}: ${resp.statusText}`);
+  //   }
+  //   return await resp.text();
+  // } catch (err) {
+  //   const message = err instanceof Error ? err.message : String(err);
+  //   throw new Error(`Failed to fetch ${fileName} : ${message}`);
+  // }
 }
 
 /**
@@ -137,6 +128,8 @@ export async function parseStaticGTFS(): Promise<StaticGTFSDataSerialized> {
   ): Promise<T[]> => {
     try {
       const txt = await fetchGTFSFile(fileName);
+      // console.log(txt.slice(0, 256));
+      console.log(fileName, '👍');
       return await parser(txt);
     } catch (err) {
       console.warn(
@@ -189,7 +182,7 @@ export async function parseStaticGTFS(): Promise<StaticGTFSDataSerialized> {
     list.push(st);
     result.stopTimes[st.trip_id] = list;
   });
-
+  console.log('👉 parseStaticGTFS completed');
   return result;
 }
 
@@ -198,7 +191,7 @@ export async function parseStaticGTFS(): Promise<StaticGTFSDataSerialized> {
  * This is copied/adapted from the original parser so it can be reused in the API.
  */
 export function enrichVehicleWithStaticData(
-  vehicleData: any,
+  vehicleData: VehiclePositionData,
   staticData: StaticGTFSDataSerialized
 ): Record<string, any> {
   const enriched: Record<string, any> = { ...vehicleData };
@@ -236,6 +229,9 @@ export function enrichVehicleWithStaticData(
 
   if (resolvedRouteId) {
     const route = staticData.routes[resolvedRouteId];
+    if (route.route_id === '9011001001000000') {
+      console.log({ route, vehicleData });
+    }
     if (route) {
       enriched.routeInfo = {
         route_id: route.route_id,

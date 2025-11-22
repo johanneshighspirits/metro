@@ -11,10 +11,12 @@ type Props = { data: MetroItem[] };
 
 export default function Metro({ data }: Props) {
   const fetcher = (url: string) =>
-    fetch(url).then((r) => {
-      if (!r.ok) throw new Error('failed to fetch');
-      return r.json();
-    }) as Promise<MetroItem[]>;
+    fetch(url)
+      .then((r) => {
+        if (!r.ok) throw new Error('failed to fetch');
+        return r.json();
+      })
+      .then((data) => data.vehicles) as Promise<MetroItem[]>;
 
   const { data: rtData } = useSWR('/api/metro/rt', fetcher, {
     refreshInterval: REFRESH_INTERVAL,

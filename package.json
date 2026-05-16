@@ -17,7 +17,7 @@
     "dotenv": "^17.2.3",
     "fflate": "^0.8.2",
     "leaflet": "^1.9.4",
-    "next": "16.0.7",
+    "next": "16.0.10",
     "protobufjs": "^7.5.4",
     "react": "19.2.0",
     "react-dom": "19.2.0",
